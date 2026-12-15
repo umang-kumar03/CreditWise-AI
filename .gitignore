@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+kaggle.json
+# Historical loans are large and are rebuilt with scripts/download_data.py and scripts/prepare_data.py
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+catboost_info/
+.DS_Store
+
+# Local evaluation only. No redistribution permission assumed.
+data/samples/historical_*.csv

@@ -1,0 +1,10 @@
+loan_status,loans,pct_of_loans,volume_musd,avg_interest_rate_pct
+Fully Paid,1076751,47.63,15219.2,12.62
+Current,878317,38.85,14002.8,12.77
+Charged Off,268559,11.88,4180.1,15.71
+Late (31-120 days),21467,0.95,363.8,15.64
+In Grace Period,8436,0.37,149.1,15.46
+Late (16-30 days),4349,0.19,75.6,15.41
+Does not meet the credit policy. Status:Fully Paid,1988,0.09,17.6,13.98
+Does not meet the credit policy. Status:Charged Off,761,0.03,7.3,14.6
+Default,40,0.0,0.6,16.18

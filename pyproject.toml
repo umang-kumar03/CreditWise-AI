@@ -1,0 +1,18 @@
+[project]
+name = "creditwise-ai"
+version = "1.0.0"
+description = "Credit risk and loan portfolio decision support, trained on Lending Club data"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 190
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "B", "I"]
+ignore = ["B008", "B905", "B023", "I001"]

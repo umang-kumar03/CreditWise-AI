@@ -1,0 +1,54 @@
+# Single source of configuration for CreditWise AI. All money is in USD.
+seed: 42
+resources:
+  n_jobs: 2            # CPU threads used by training
+  duckdb_memory: 4GB
+dataset:
+  name: All Lending Club Loan Data
+  kaggle_id: wordsforthewise/lending-club
+  file: accepted_2007_to_2018Q4.csv.gz
+  # SHA-256 of the Kaggle .csv.gz as published by two independent repositories (see docs/DATASET_GUIDE.md)
+  expected_sha256: 55c16f75120f897683f02e7aabcf080d0e4a20c4832feb1d592cfa941bd62a2d
+  expected_size_bytes: 392582231
+cohort:
+  # Both loan terms are fully mature for originations up to 2014-02 (snapshot runs to 2019-03).
+  start: "2012-01-01"
+  train_end: "2013-06-30"
+  valid_end: "2013-09-30"
+  calib_end: "2013-12-31"
+  calib_select_start: "2013-12-01"   # last calibration month picks the calibration method
+  test_end: "2014-02-28"
+  # 36-month loans only: a later out-of-time challenge window
+  oot_end: "2015-12-31"
+modes:
+  quick: 50000
+  standard: 500000
+  full: null
+tuning:
+  sample_rows: 40000
+  cv_splits: 3
+  scoring: roc_auc
+  n_iter: {logistic_regression: 6, decision_tree: 12, random_forest: 5, xgboost: 12, lightgbm: 12, catboost: 6}
+selection_weights:     # must sum to 1; scored on validation data only
+  roc_auc: 0.25
+  pr_auc: 0.15
+  recall_top20: 0.15
+  calibrated_brier: 0.15
+  expected_profit: 0.15
+  stability: 0.05
+  latency: 0.05
+  explainability: 0.05
+finance_defaults:      # assumptions, not model outputs
+  interest_rate_pct: 13.0
+  funding_cost_pct: 3.0
+  operating_cost_pct: 1.0
+  ead_factor: 1.0
+optimization:
+  time_limit_s: 20
+  mip_gap: 0.0005
+api:
+  max_batch_rows: 10000
+  max_body_mb: 10
+app:
+  max_rows: 50000
+  explain_top_n: 200

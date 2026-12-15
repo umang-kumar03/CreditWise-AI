@@ -1,0 +1,164 @@
+{
+  "dataset": "All Lending Club Loan Data",
+  "kaggle_id": "wordsforthewise/lending-club",
+  "required_file": "accepted_2007_to_2018Q4.csv.gz",
+  "kaggle_file_sha256_published": "55c16f75120f897683f02e7aabcf080d0e4a20c4832feb1d592cfa941bd62a2d",
+  "prepared_at": "2026-12-15T13:51:51+00:00",
+  "mode": "standard",
+  "ingestion": {
+    "source": "public_git_extracts",
+    "raw_rows": 2260701,
+    "raw_columns": 20,
+    "original_file_columns": 151,
+    "matched_resolved_loans": 1079791,
+    "resolved_loans_2012_2016": 1079913,
+    "agreement_with_151_column_sample": {
+      "loans_compared": 92162,
+      "loan_status": 1.0,
+      "purpose": 1.0,
+      "delinq_2yrs": 1.0,
+      "revol_bal": 1.0,
+      "total_acc": 1.0,
+      "inq_last_6mths": 1.0
+    },
+    "agreement_with_independent_36m_extract": {
+      "loans_compared": 589419,
+      "loan_status": 1.0,
+      "purpose": 1.0,
+      "delinq_2yrs": 1.0,
+      "revol_bal": 1.0,
+      "total_acc": 1.0,
+      "inq_last_6mths": 1.0
+    },
+    "files": {
+      "full_rows": {
+        "repo": "https://github.com/Pc021/credit-risk-survival-analysis",
+        "commit": "fd6c983be76eb890f11dbe08c550da91f80b06bb",
+        "path": "data/bronze/tabela_bronze.parquet",
+        "role": "Every row of the Kaggle file, 20 of its 151 columns, values unmodified",
+        "sha256": {
+          "part.0.parquet": "5d2674de53b0465bf98ae81fc5a6f764378f30e9c8c376e26d51723db8889105",
+          "part.1.parquet": "6af2f681f06dbb5e545fbeb13b74dd1c1e31dfa53a5205236b42f043ebd9e4fd",
+          "part.10.parquet": "8bd25220a59d79ef3a3877ddf6ea801f2d1abe9910092e990bff4c83d7783446",
+          "part.11.parquet": "ae1e907b9881d59b146dbae432165bba7e56fe496f4d2e6e40fa13969a874fd2",
+          "part.12.parquet": "dec7cfb3566b423208fd2fed4defe2540e75df49feb5ea937f118b60dd130ae5",
+          "part.13.parquet": "d7ea205c54d52c16d899194ad8d32523803644cf055b7f1ea72d4a7c89dbdc17",
+          "part.14.parquet": "521024847844863418e9405bc07127e114c995b96202c55f56ec036cc2248707",
+          "part.15.parquet": "c9c716b1f2802d66365b9b6ba0d2a2c29460962aa0714778b729e1ccc855f8a8",
+          "part.16.parquet": "6c0c2c843ff2df47c03d2ae58e77a4225318878ed55aa0a0d44862a94acee954",
+          "part.17.parquet": "b2f2ce1040d06e07584a90a5199fca25d171067f942727024acd01fab4f000e5",
+          "part.18.parquet": "a71980f8baa3148c9496d82b8788ccc43c9aab6ca316d4e2556b9d9575427810",
+          "part.19.parquet": "f7a11751b56e5f3dbee43dc79e46d487e7c879dc9b7d9c105a5f08b0adf4aa87",
+          "part.2.parquet": "ad1629db2971ec804de193ac17b3a6b0130662f3db662b485ebbd157b51ff6fc",
+          "part.20.parquet": "7229827fc9a65565fc8d71fc39f73a1775b19e4568669554547ad8151f630605",
+          "part.21.parquet": "9b966e52f41fc726025e41bcd7fcc41dd5e0f1077a466dc26fb57fe18f3041e0",
+          "part.22.parquet": "00f2c2182b2596f50de8c9ee62873e14708be7bfe7b4be91eaade6cbb5d442f4",
+          "part.23.parquet": "03f0ea4948d9e25d798ba52a6f88f85f725962dbcd85ba93faadab739368a113",
+          "part.24.parquet": "8ead1d44bf8177f655bc502dab02ca4c429713970d0c3023a906d5039de61d0a",
+          "part.25.parquet": "5ced4775c661b0efbe380a46751c0bead7fd636b774a048fe7ca3ce44fd30dcc",
+          "part.3.parquet": "6c1cea96f766937d96d2ea23a3f70a34fee80b00c5b14489634af95182243c03",
+          "part.4.parquet": "6f9ff77efd730082558ec1681ad5477076d74647b775f59387609aa2c7ba7483",
+          "part.5.parquet": "9179e4e339e76d04615d5393afd450eaed144d897f66083903249d148e208fdd",
+          "part.6.parquet": "9db40108c1303c1589ad0afa3ab1f2a8b8bff60ef183a0793cede73873abc9fd",
+          "part.7.parquet": "7c2ed8e51a132e86cf7b7051cea727b08bfb5894fdc6805c80e29c3ad7f3e69b",
+          "part.8.parquet": "dfe26e4dcca2f457e46b21b1f09718ff3bbbbd7b07e9f1ca0103529d65d5a297",
+          "part.9.parquet": "43b9184aad9fdb3cb197de0fe3c5996f45762044510a4aefe6fb9c02541855ef"
+        }
+      },
+      "resolved_features": {
+        "repo": "https://github.com/charanteja101/credit-scoring-system",
+        "commit": "a297584bcc263989234b46a7b98136f6b0ad1849",
+        "path": "data/processed/loans_2012_2016.csv.gz",
+        "role": "Resolved 2012-2016 loans with the bureau columns missing from full_rows",
+        "sha256": {
+          "loans_2012_2016.csv.gz": "cd63b6a11013ad8a6586a0c5640717ecd6c981abcd36d83b73f122cba328f6b7"
+        }
+      },
+      "full_columns_sample": {
+        "repo": "https://github.com/Juan-Ferreyra/Lending-club-riesgo-crediticio",
+        "commit": "28fbd2b8c980bd86c0a87010fe3fee50c4f36fce",
+        "path": "data/lending_club_muestra.csv.gz",
+        "role": "115,000 resolved loans with all 151 original columns. Used for repayment cash flows and as a check",
+        "sha256": {
+          "lending_club_muestra.csv.gz": "c863e3348c96428195f158bf456c8abc289515737d77f59981804c1f5eed82da"
+        }
+      },
+      "cross_check": {
+        "repo": "https://github.com/Sanaurrehmanarain/dynamic-credit-risk-xai",
+        "commit": "0f626054bc867e2e2c5d003da021eafab20be857",
+        "path": "data/processed/pd_cohort_2011_2015_36m.parquet",
+        "role": "Independent 36-month extract with loan ids. Used only to verify the join",
+        "sha256": {
+          "pd_cohort_2011_2015_36m.parquet": "1590845ecd77d34eb8c36f954a0fea6ac2927927dd33f678829512b757e7fcb6"
+        }
+      }
+    }
+  },
+  "loans": 2260668,
+  "issue_range": [
+    "2007-06-01",
+    "2018-12-01"
+  ],
+  "last_payment_observed": "2019-03-01",
+  "status_counts": {
+    "Fully Paid": 1076751,
+    "Current": 878317,
+    "Charged Off": 268559,
+    "Late (31-120 days)": 21467,
+    "In Grace Period": 8436,
+    "Late (16-30 days)": 4349,
+    "Does not meet the credit policy. Status:Fully Paid": 1988,
+    "Does not meet the credit policy. Status:Charged Off": 761,
+    "Default": 40
+  },
+  "repayment_rows": 115000,
+  "cohort_rows": 642073,
+  "cohort_fingerprint_sha256": "e1f27a6f41b47328dd1ebe57998fdc61d478e4a8302cbe34cf08882d8eba76b9",
+  "splits": [
+    {
+      "split": "train",
+      "first_issue": "2012-01-01T00:00:00.000",
+      "last_issue": "2013-06-01T00:00:00.000",
+      "loans": 106728,
+      "defaults": 17039,
+      "default_rate": 0.1596488269,
+      "share_60m": 0.2074900682
+    },
+    {
+      "split": "valid",
+      "first_issue": "2013-07-01T00:00:00.000",
+      "last_issue": "2013-09-01T00:00:00.000",
+      "loans": 37565,
+      "defaults": 5846,
+      "default_rate": 0.1556235858,
+      "share_60m": 0.2728869959
+    },
+    {
+      "split": "calib",
+      "first_issue": "2013-10-01T00:00:00.000",
+      "last_issue": "2013-12-01T00:00:00.000",
+      "loans": 43858,
+      "defaults": 6782,
+      "default_rate": 0.1546354143,
+      "share_60m": 0.270851384
+    },
+    {
+      "split": "test",
+      "first_issue": "2014-01-01T00:00:00.000",
+      "last_issue": "2014-02-01T00:00:00.000",
+      "loans": 30818,
+      "defaults": 5001,
+      "default_rate": 0.1622752937,
+      "share_60m": 0.2719514569
+    },
+    {
+      "split": "oot36",
+      "first_issue": "2014-03-01T00:00:00.000",
+      "last_issue": "2015-12-01T00:00:00.000",
+      "loans": 423104,
+      "defaults": 61596,
+      "default_rate": 0.1455812283,
+      "share_60m": 0.0
+    }
+  ]
+}

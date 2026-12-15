@@ -1,0 +1,7 @@
+# Tests and linting
+-r requirements-api.txt
+-r requirements-train.txt
+pytest==9.1.1
+httpx==0.29.0
+ruff==0.17.7
+pypdf==6.17.0

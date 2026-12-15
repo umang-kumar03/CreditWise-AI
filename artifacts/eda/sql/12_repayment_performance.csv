@@ -1,0 +1,5 @@
+term_months,loan_status,loans,principal_repaid_pct,net_recovery_pct,interest_received_pct
+36,Charged Off,2074,42.2,6.1,15.2
+36,Fully Paid,14121,99.9,0.0,16.9
+60,Charged Off,1356,30.1,7.5,29.3
+60,Fully Paid,4185,99.3,0.0,35.6

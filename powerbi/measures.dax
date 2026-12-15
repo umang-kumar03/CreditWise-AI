@@ -1,0 +1,32 @@
+-- CreditWise AI measures. Create each one in the fact_customer_assessment table.
+
+Total Loan Amount = SUM ( fact_customer_assessment[loan_amnt] )
+
+Average Default Probability = AVERAGE ( fact_customer_assessment[predicted_pd] )
+
+Exposure Weighted PD =
+DIVIDE (
+    SUMX ( fact_customer_assessment, fact_customer_assessment[loan_amnt] * fact_customer_assessment[predicted_pd] ),
+    CALCULATE ( [Total Loan Amount], NOT ISBLANK ( fact_customer_assessment[predicted_pd] ) )
+)
+
+Expected Credit Loss = SUM ( fact_customer_assessment[expected_credit_loss] )
+
+Expected Profit = SUM ( fact_customer_assessment[expected_profit] )
+
+Customers = COUNTROWS ( fact_customer_assessment )
+
+Eligible Customers =
+CALCULATE ( [Customers], fact_customer_assessment[policy_status] = "Eligible under policy" )
+
+Eligibility Rate = DIVIDE ( [Eligible Customers], [Customers] )
+
+High Risk Customers = CALCULATE ( [Customers], fact_customer_assessment[risk_category] = "High" )
+
+Loss Rate = DIVIDE ( [Expected Credit Loss], [Total Loan Amount] )
+
+Capital Utilization =
+CALCULATE (
+    MAX ( optimization_results[capital_utilization] ),
+    optimization_results[strategy] = "Optimized portfolio"
+)

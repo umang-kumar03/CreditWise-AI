@@ -1,0 +1,25 @@
+{
+  "lgd_pct": {
+    "36": 51.6,
+    "60": 62.4
+  },
+  "phi_repaid": {
+    "36": 0.809,
+    "60": 0.701
+  },
+  "phi_default": {
+    "36": 0.626,
+    "60": 0.527
+  },
+  "loans": {
+    "36": {
+      "repaid": 44961,
+      "charged_off": 7331
+    },
+    "60": {
+      "repaid": 4185,
+      "charged_off": 1356
+    }
+  },
+  "definition": "Dollar-weighted. LGD = (principal - principal received - recoveries net of fees) / principal. phi = interest received / contractual interest. Mature 2010+ loans in the repayment table."
+}

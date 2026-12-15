@@ -1,0 +1,13 @@
+# Data preparation, training, plots and notebooks
+-r requirements.txt
+duckdb==2.0.1
+pyarrow==26.0.1
+xgboost-cpu==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+matplotlib==3.11.2
+kagglehub==1.0.3
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+# GPU or macOS: replace xgboost-cpu with xgboost

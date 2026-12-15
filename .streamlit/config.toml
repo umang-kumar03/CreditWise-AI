@@ -1,0 +1,38 @@
+[theme]
+base = "light"
+primaryColor = "#0969DA"
+backgroundColor = "#F5F9FD"
+secondaryBackgroundColor = "#E8F3FF"
+textColor = "#071D49"
+borderColor = "#BFD3EA"
+baseRadius = "10px"
+font = "NotoSans, sans-serif"
+headingFont = "NotoSans, sans-serif"
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "NotoSans"
+url = "app/static/noto-sans-latin-400-normal.woff2"
+style = "normal"
+weight = 400
+[[theme.fontFaces]]
+family = "NotoSans"
+url = "app/static/noto-sans-latin-600-normal.woff2"
+style = "normal"
+weight = 600
+[[theme.fontFaces]]
+family = "NotoSans"
+url = "app/static/noto-sans-latin-700-normal.woff2"
+style = "normal"
+weight = 700
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+enableStaticServing = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false

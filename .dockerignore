@@ -1,0 +1,8 @@
+.git
+.venv
+data/raw
+data/interim
+data/processed
+notebooks
+**/__pycache__
+data/samples/historical_*.csv

@@ -1,0 +1,12 @@
+# Deployment: Streamlit app. Pinned to the versions the model artifacts were built and tested with (Python 3.13).
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+plotly==7.2.0
+reportlab==5.0.1
+openpyxl==3.1.5
+joblib==1.6.0
+PyYAML==6.0.3

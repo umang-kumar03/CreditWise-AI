@@ -1,0 +1,121 @@
+{
+ "annual_inc": {
+  "label": "Annual Income ($)",
+  "unit": "USD / year",
+  "type": "number",
+  "required": true,
+  "description": "Self-reported gross annual income at application"
+ },
+ "loan_amnt": {
+  "label": "Loan Amount ($)",
+  "unit": "USD",
+  "type": "number",
+  "required": true,
+  "description": "Requested principal"
+ },
+ "term": {
+  "label": "Loan Term (Months)",
+  "unit": "months",
+  "type": "integer",
+  "required": true,
+  "description": "Contract length. The model supports 36 and 60 months"
+ },
+ "fico_score": {
+  "label": "Credit Score (FICO)",
+  "unit": "points",
+  "type": "integer",
+  "required": true,
+  "description": "FICO score at application. Training used the midpoint of the 5-point reported band"
+ },
+ "dti": {
+  "label": "Debt-to-Income Ratio (%)",
+  "unit": "%",
+  "type": "number",
+  "required": true,
+  "description": "Monthly debt payments, excluding mortgage and this loan, over monthly income"
+ },
+ "delinq_2yrs": {
+  "label": "Number of Delinquencies",
+  "unit": "count, last 2 years",
+  "type": "integer",
+  "required": false,
+  "description": "30+ day past-due incidents in the last two years"
+ },
+ "emp_length": {
+  "label": "Employment Length (Years)",
+  "unit": "years, 10 = 10 or more",
+  "type": "integer",
+  "required": false,
+  "description": "Years in current employment, capped at 10. 0 means under one year"
+ },
+ "credit_history_months": {
+  "label": "Credit History (Months)",
+  "unit": "months",
+  "type": "integer",
+  "required": false,
+  "description": "Months between the earliest credit line and the application"
+ },
+ "home_ownership": {
+  "label": "Home Ownership",
+  "unit": "",
+  "type": "category",
+  "required": false,
+  "description": "Housing status reported by the applicant"
+ },
+ "purpose": {
+  "label": "Loan Purpose",
+  "unit": "",
+  "type": "category",
+  "required": false,
+  "description": "Stated reason for borrowing"
+ },
+ "revol_bal": {
+  "label": "Revolving Balance ($)",
+  "unit": "USD",
+  "type": "number",
+  "required": false,
+  "description": "Total revolving credit balance"
+ },
+ "revol_util": {
+  "label": "Credit Utilization (%)",
+  "unit": "%",
+  "type": "number",
+  "required": false,
+  "description": "Revolving balance over revolving limit"
+ },
+ "open_acc": {
+  "label": "Open Credit Accounts",
+  "unit": "count",
+  "type": "integer",
+  "required": false,
+  "description": "Open credit lines"
+ },
+ "total_acc": {
+  "label": "Total Credit Accounts",
+  "unit": "count",
+  "type": "integer",
+  "required": false,
+  "description": "Credit lines ever opened"
+ },
+ "inq_last_6mths": {
+  "label": "Credit Inquiries (6 Months)",
+  "unit": "count",
+  "type": "integer",
+  "required": false,
+  "description": "Hard inquiries in the last six months"
+ },
+ "mort_acc": {
+  "label": "Mortgage Accounts",
+  "unit": "count",
+  "type": "integer",
+  "required": false,
+  "description": "Mortgage accounts"
+ },
+ "pub_rec": {
+  "label": "Derogatory Public Records",
+  "unit": "count",
+  "type": "integer",
+  "required": false,
+  "description": "Derogatory public records"
+ }
+}

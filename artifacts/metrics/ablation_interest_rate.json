@@ -1,0 +1,20 @@
+{
+ "model": "LightGBM",
+ "params": {
+  "subsample": 0.8,
+  "reg_lambda": 5,
+  "num_leaves": 15,
+  "n_estimators": 350,
+  "min_child_samples": 400,
+  "learning_rate": 0.03,
+  "colsample_bytree": 0.5
+ },
+ "without_rate": {
+  "roc_auc": 0.6772619136938774,
+  "pr_auc": 0.2786062781042286
+ },
+ "with_rate": {
+  "roc_auc": 0.6874534842421454,
+  "pr_auc": 0.2872214853650116
+ }
+}

@@ -1,0 +1,6 @@
+policy_status,sort_order
+Eligible under policy,1
+Manual review required,2
+Not eligible under policy,3
+Additional information required,4
+Outside supported model domain,5

@@ -1,0 +1,11 @@
+customer_id,annual_inc,loan_amnt,term,fico_score,dti,delinq_2yrs,emp_length,credit_history_months,home_ownership,purpose,revol_bal,revol_util,open_acc,total_acc,inq_last_6mths,mort_acc,pub_rec,int_rate
+SYN-00001,51100,15000,36,696,10.07,0,10,112,RENT,credit_card,9524,49.6,8,12,0,0,0,13.11
+SYN-00002,75100,10000,36,763,5.46,1,3,105,MORTGAGE,debt_consolidation,28209,50.8,14,37,0,4,0,7.9
+SYN-00003,87100,12000,36,666,5.06,0,4,147,RENT,debt_consolidation,10744,57.6,7,18,1,3,0,21.98
+SYN-00004,83700,25000,60,690,14.64,0,10,217,MORTGAGE,debt_consolidation,22322,51.1,19,23,1,3,0,18.75
+SYN-00005,40800,3600,36,733,20.97,0,3,182,RENT,credit_card,6275,61.6,4,9,0,0,1,11.14
+SYN-00006,44300,5500,36,692,23.73,0,7,142,RENT,home_improvement,15925,69.6,9,19,1,1,0,12.12
+SYN-00007,34500,18000,36,681,10.37,0,10,88,MORTGAGE,credit_card,18091,64.6,12,16,0,0,0,16.29
+SYN-00008,44300,16400,36,820,16.62,0,2,126,OWN,debt_consolidation,12983,2.0,10,16,0,0,0,6.62
+SYN-00009,109900,30000,36,721,15.07,1,10,137,MORTGAGE,major_purchase,12229,48.4,14,27,2,0,0,18.49
+SYN-00010,79300,25000,60,669,25.04,0,4,147,RENT,credit_card,33743,86.7,8,21,0,1,0,21.49

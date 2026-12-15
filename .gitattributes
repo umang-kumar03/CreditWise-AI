@@ -1,0 +1,8 @@
+# Artifacts are checked by SHA-256, so their bytes must not change
+artifacts/** -text
+*.joblib binary
+*.db binary
+*.png binary
+*.woff2 binary
+*.pdf binary
+*.ipynb linguist-documentation

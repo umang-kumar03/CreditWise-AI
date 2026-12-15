@@ -1,0 +1,214 @@
+{
+ "artifacts/calibration/calibrator.joblib": {
+  "bytes": 90,
+  "sha256": "5d6d6b12c7aa471bdf55e1c1404d553e40edd51adabc857fceea5fdcafd730fe"
+ },
+ "artifacts/eda/categories.json": {
+  "bytes": 790,
+  "sha256": "92cfd13ff3bd1c80f8991ecf8e3b986bf6774b010d43545eeab43cac8772a10d"
+ },
+ "artifacts/eda/correlation.csv": {
+  "bytes": 2395,
+  "sha256": "1d14d99ed2e114683da307cfda1f110a4f7372fb1e874948857d2ea14a34a8d8"
+ },
+ "artifacts/eda/default_by_decile.json": {
+  "bytes": 3055,
+  "sha256": "f6c3870d77402c714f6cacc5d65557717f0b07c09dae897c7552728a92635ff5"
+ },
+ "artifacts/eda/feature_screening.csv": {
+  "bytes": 946,
+  "sha256": "94ea5d63900346cf93e031fcc7f2bb194daee0eb58eed67df08eb95e7eb973a9"
+ },
+ "artifacts/eda/histograms.json": {
+  "bytes": 12131,
+  "sha256": "57809ba166fb41ee921da800ce3793cd597aabb84b62e2f3af35c4bbf7ebe65d"
+ },
+ "artifacts/eda/numeric_summary.csv": {
+  "bytes": 1638,
+  "sha256": "e24276660be6f42ce84bc45e968d380716a95049e0bae126df44517aa7d3e31c"
+ },
+ "artifacts/eda/sql/01_portfolio_overview.csv": {
+  "bytes": 463,
+  "sha256": "ad1dc3f2ba3bf00ca93dc2d7ea67497f42bf89ac1e164d345313d06f3082da4a"
+ },
+ "artifacts/eda/sql/02_default_rate_by_purpose.csv": {
+  "bytes": 330,
+  "sha256": "ee4e626a8be9f293efa8f0923fd2d9da876b8dae87c361ba8b282d05002a9fd2"
+ },
+ "artifacts/eda/sql/03_default_rate_by_income.csv": {
+  "bytes": 216,
+  "sha256": "10bd8f3afb163cf4051cce360dc7ca2f772a64a865c2dee9a55bab579c8a91a2"
+ },
+ "artifacts/eda/sql/04_default_rate_by_fico.csv": {
+  "bytes": 214,
+  "sha256": "18b0b7d524855cef132f5ce51283d8a63b1ac71030b1be2e284610beedf84e8a"
+ },
+ "artifacts/eda/sql/05_default_rate_by_loan_amount.csv": {
+  "bytes": 174,
+  "sha256": "9881730bf0aa58311a707112d28c9f322a939cb01acf3070c79011f394037cb5"
+ },
+ "artifacts/eda/sql/06_default_rate_by_employment.csv": {
+  "bytes": 403,
+  "sha256": "147717768f5619decff6dc3020b8f6dc957e79a61e3f47fbac3466457d2285c6"
+ },
+ "artifacts/eda/sql/07_default_rate_by_term.csv": {
+  "bytes": 128,
+  "sha256": "fb2c459d258dfc8ba4a7ae9e12a2fed554b5e08e11ba6fd2545414763ac6f9dc"
+ },
+ "artifacts/eda/sql/08_vintage_analysis.csv": {
+  "bytes": 845,
+  "sha256": "53efda35613ba40084b7dc4a2f5bed6a263bfb15f131ab5b32eda3b53f33b4ad"
+ },
+ "artifacts/eda/sql/09_monthly_trend.csv": {
+  "bytes": 3869,
+  "sha256": "fe1efafd10721175e57261abe6d075fa4c769b9f68ce09d53c94b628ed3474b8"
+ },
+ "artifacts/eda/sql/10_yearly_summary.csv": {
+  "bytes": 414,
+  "sha256": "9c9795007bac2e0a0b9a5db2a84aeb141ce5d8fa2327e78893b7c33055431e11"
+ },
+ "artifacts/eda/sql/11_interest_rates.csv": {
+  "bytes": 287,
+  "sha256": "0408b2a8159a9fc7d89260f29bdc889bbe45aed1eb3d0e71e875a60d74170235"
+ },
+ "artifacts/eda/sql/12_repayment_performance.csv": {
+  "bytes": 225,
+  "sha256": "e78384272b3d05cefbd7ae879a50ca627790f0a25abf1fd48df3f2666ae087e8"
+ },
+ "artifacts/eda/sql/13_missing_values.csv": {
+  "bytes": 172,
+  "sha256": "deb2c2fb33c5892aa17b454f7a8e176e2bebd83b13218a741816dc955653e353"
+ },
+ "artifacts/eda/sql/14_high_risk_segments.csv": {
+  "bytes": 535,
+  "sha256": "89d60cd3375cb461547bdaf5e1d3fa0db802fc60b05cc651297a93548393c654"
+ },
+ "artifacts/eda/sql/15_portfolio_concentration.csv": {
+  "bytes": 436,
+  "sha256": "c2610c5ed02a67a2d5c103bcd0cb44b3d5220f01fe8319685e2fb821f983e2cd"
+ },
+ "artifacts/eda/summary.json": {
+  "bytes": 871,
+  "sha256": "9892b99f4b38c9b7a366ee049603cdf6b15e929454862bb4bc0917fc0e75f997"
+ },
+ "artifacts/metadata/data_dictionary.json": {
+  "bytes": 3041,
+  "sha256": "651b4515faa2297a5c4171e3fd8215d08f6b3a3fdbb5274fea6d2bc4059c1cba"
+ },
+ "artifacts/metadata/dataset_manifest.json": {
+  "bytes": 7150,
+  "sha256": "fe2f44ff3eec3d957a3295f53a428e0b668cdaa0f97e0f9c07bea18a1c1fb616"
+ },
+ "artifacts/metadata/drift_reference.json": {
+  "bytes": 8120,
+  "sha256": "5d206d808609ca95709246bdc6904ba04ceccc68d7bc07daf6b2e3c731eb2d6a"
+ },
+ "artifacts/metadata/financial_assumptions.json": {
+  "bytes": 522,
+  "sha256": "bcc59cc51df80a45947f512e5599e4d1c975e721dab0831a5e2cdca6f18b02f7"
+ },
+ "artifacts/metadata/model_metadata.json": {
+  "bytes": 6591,
+  "sha256": "38ae19bf3748e36bc2621b320018e8828c04ebb67aaece9520f3d92f1b49a2de"
+ },
+ "artifacts/metadata/synthetic_generator.json": {
+  "bytes": 41687,
+  "sha256": "b0976e2e34be8a9fdec496dad0f5d5ed761b79f6edc11916cf732407e2b900cc"
+ },
+ "artifacts/metrics/ablation_interest_rate.json": {
+  "bytes": 373,
+  "sha256": "378d938be2d29db75fcab95b73572d6d00e5e63ac54b9d342b527d60134cc5cb"
+ },
+ "artifacts/metrics/calibration_comparison.csv": {
+  "bytes": 2538,
+  "sha256": "c448814a44f516c16d6abbd25aee1b2950a4adfcd15981dc3b88e35a742c98a9"
+ },
+ "artifacts/metrics/calibration_curves.json": {
+  "bytes": 9361,
+  "sha256": "94519067be39b8cb7ef2243e60e3285594e1b4a70166c03bab36bde51f021a34"
+ },
+ "artifacts/metrics/class_imbalance.csv": {
+  "bytes": 2011,
+  "sha256": "e02da4547edb8ff970ce8cb4eae9ff4ca10b1d9bd1d309dd4ff8a160961b7ad4"
+ },
+ "artifacts/metrics/curves.json": {
+  "bytes": 49502,
+  "sha256": "1a09d2f26a3e35c0d13935a76ae80acc24bfa6e3565d28c8f702ec7996186ed8"
+ },
+ "artifacts/metrics/fairness.csv": {
+  "bytes": 1536,
+  "sha256": "0deb4696a7741b1da8bf7643551492839b54bacef1123fe66f9f32b37acb14dc"
+ },
+ "artifacts/metrics/lending_comparison.json": {
+  "bytes": 1983,
+  "sha256": "b3e12e4a608a3dd6672f3a804fac4b700fc5c18ab605a92e52472dee6b0e2692"
+ },
+ "artifacts/metrics/model_comparison.json": {
+  "bytes": 21137,
+  "sha256": "7d7230b6cf33ae8eb2f7091caeef8ff606ca41a33df525cfd11cd0128a80ec95"
+ },
+ "artifacts/metrics/policy_curve_validation.csv": {
+  "bytes": 7043,
+  "sha256": "671ff90ad72269bb9a78b75c49e4a8bd5c18d04781f5068aae5fe686760a5115"
+ },
+ "artifacts/metrics/selection.json": {
+  "bytes": 7667,
+  "sha256": "a7ecde7577fb7a5b8bcd0f604f7bb6345f6aebd803804bf2262cc08df8b2bd28"
+ },
+ "artifacts/metrics/shap_global.json": {
+  "bytes": 139886,
+  "sha256": "3e90af6f7fed7a046a831a8db7c6d33653a78edad790dce7a32820bba9c5d302"
+ },
+ "artifacts/metrics/test_confidence_intervals.json": {
+  "bytes": 244,
+  "sha256": "4d028f421555444bc5baa16a8b33587f166187cc845f187d3f24a44f6e250aa1"
+ },
+ "artifacts/metrics/threshold_analysis.json": {
+  "bytes": 19574,
+  "sha256": "d11e0580954506d7741480e53de60c3f586bddc89e5151ae373f79b44279a943"
+ },
+ "artifacts/metrics/tuning.json": {
+  "bytes": 13150,
+  "sha256": "704d5738ac4b3514d89713993c748ce1fa45424380883a0bb68b66f8886f8d2b"
+ },
+ "artifacts/models/final_model.joblib": {
+  "bytes": 85757,
+  "sha256": "7a75572d522e268ce8d9cff29a258abdd8507f7fb79edec921e84766ed987d7f"
+ },
+ "artifacts/plots/calibration_curve.png": {
+  "bytes": 62741,
+  "sha256": "5b65f6c80ff820361a00c7a60a4b2aaa99550faf2336bcd73f61ab1c3cd06036"
+ },
+ "artifacts/plots/confusion_matrices.png": {
+  "bytes": 134612,
+  "sha256": "6645ce6573d94b617aa1e0f049241cd9e9737d3c988f35fbde67ad55e34e6c54"
+ },
+ "artifacts/plots/default_rate_by_feature.png": {
+  "bytes": 132751,
+  "sha256": "9f7bdc59566592d5a791be899e6c0d852addbf22dd8fe0301b84271bd7df5910"
+ },
+ "artifacts/plots/distributions.png": {
+  "bytes": 57445,
+  "sha256": "8d475195ea132e4b32bb61642d3f04ffe88fdc75f270721a7a949bb298feb8dd"
+ },
+ "artifacts/plots/feature_importance.png": {
+  "bytes": 91386,
+  "sha256": "bd69d1ac15ad166ce2ac2736b4fde032613c3551d307e53cec24cf1e8810d1f2"
+ },
+ "artifacts/plots/roc_pr_curves.png": {
+  "bytes": 147385,
+  "sha256": "e7f5d425523fe005e9e0047a606202004f6824f75e78810449bd04ff5754e464"
+ },
+ "artifacts/plots/shap_summary.png": {
+  "bytes": 169761,
+  "sha256": "e6be62eb00593e8a6b75eb998fb9bab4e15fc6cbbd0b7ceacd7592134dcec42f"
+ },
+ "artifacts/plots/vintage_default_rate.png": {
+  "bytes": 47349,
+  "sha256": "b6ac7d79fdac7d1a25ff3967c78a8c55f410c17e44a6d196ae1ee2f930952f80"
+ },
+ "artifacts/preprocessing/preprocessor.joblib": {
+  "bytes": 951,
+  "sha256": "db26baf57593df82b2be4ac0ba9577bf8430044d181ea5e2dddcc492768b7f3b"
+ }
+}

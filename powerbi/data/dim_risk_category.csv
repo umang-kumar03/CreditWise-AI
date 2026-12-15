@@ -1,0 +1,5 @@
+risk_category,sort_order,color
+Low,1,#16803C
+Medium,2,#D97706
+High,3,#DC2626
+Not scored,4,#64748B

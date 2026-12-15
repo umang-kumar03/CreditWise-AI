@@ -1,0 +1,39 @@
+{
+ "rows": 642073,
+ "columns": 17,
+ "default_rate": 0.1499268774734337,
+ "duplicate_ids": 0,
+ "duplicate_rows_ignoring_id": 0,
+ "dtypes": {
+  "id": "int64",
+  "issue_d": "datetime64[us]",
+  "int_rate": "float64",
+  "installment": "float64",
+  "target": "int32",
+  "annual_inc": "float64",
+  "loan_amnt": "float64",
+  "term": "int32",
+  "fico_score": "float64",
+  "dti": "float64",
+  "delinq_2yrs": "float64",
+  "emp_length": "str",
+  "credit_history_months": "int64",
+  "home_ownership": "str",
+  "purpose": "str",
+  "revol_bal": "float64",
+  "revol_util": "float64",
+  "open_acc": "float64",
+  "total_acc": "float64",
+  "inq_last_6mths": "float64",
+  "mort_acc": "float64",
+  "pub_rec": "float64",
+  "split": "str"
+ },
+ "invalid_values": {
+  "dti_negative": 0,
+  "dti_over_100": 5,
+  "revol_util_over_100": 2325,
+  "income_over_1m": 106,
+  "open_acc_above_total": 0
+ }
+}

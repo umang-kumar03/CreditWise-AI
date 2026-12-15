@@ -1,0 +1,13 @@
+metric,value
+customers,1000.0
+scored,1000.0
+total_requested,14517000.0
+average_pd,0.1575736566622037
+exposure_weighted_pd,0.17220034101691345
+expected_credit_loss,1415452.875661645
+expected_profit,1020483.6710410705
+eligible,511.0
+manual_review,96.0
+not_eligible,393.0
+needs_information,0.0
+outside_domain,0.0

@@ -1,0 +1,11 @@
+purpose,term_months,fico_group,loans,default_rate_pct,times_average
+small_business,60,FICO under 700,362,40.61,2.71
+small_business,60,FICO 700 and over,398,32.16,2.15
+other,60,FICO under 700,1117,30.8,2.05
+major_purchase,60,FICO under 700,389,30.59,2.04
+debt_consolidation,60,FICO under 700,21493,29.91,1.99
+credit_card,60,FICO under 700,6060,26.57,1.77
+home_improvement,60,FICO under 700,1531,25.8,1.72
+other,60,FICO 700 and over,915,25.36,1.69
+small_business,36,FICO under 700,3619,24.68,1.65
+house,36,FICO under 700,1347,22.72,1.52

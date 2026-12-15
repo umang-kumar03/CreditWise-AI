@@ -1,0 +1,2 @@
+customer_id,annual_inc,loan_amnt,term,fico_score,dti,delinq_2yrs,emp_length,credit_history_months,home_ownership,purpose,revol_bal,revol_util,open_acc,total_acc,inq_last_6mths,mort_acc,pub_rec,int_rate
+EXAMPLE-1,75000.0,20000.0,36,700,18.0,0,6,180,RENT,debt_consolidation,12000.0,50.0,10,24,0,1,0,11.5

@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "approach": "Traditional rules",
+   "applicants_passing": 10078,
+   "pass_rate": 0.3270166785644753,
+   "defaults_screened_out": 0.7838432313537292,
+   "funded_loans": 8910,
+   "capital_utilization": 0.9999999457883542,
+   "observed_charge_off_rate_funded": 0.1058361391694725,
+   "expected_credit_loss": 8632162.89868637,
+   "expected_profit": 10231600.749568455,
+   "simulated_profit_given_outcomes": 10162884.438402753
+  },
+  {
+   "approach": "ML policy",
+   "applicants_passing": 14153,
+   "pass_rate": 0.4592445973132585,
+   "defaults_screened_out": 0.719256148770246,
+   "funded_loans": 9444,
+   "capital_utilization": 0.9999941632127975,
+   "observed_charge_off_rate_funded": 0.09847522236340533,
+   "expected_credit_loss": 6846047.851265289,
+   "expected_profit": 9002123.426157206,
+   "simulated_profit_given_outcomes": 8573980.782167524
+  },
+  {
+   "approach": "Optimized lending",
+   "applicants_passing": 14153,
+   "pass_rate": 0.4592445973132585,
+   "defaults_screened_out": 0.719256148770246,
+   "funded_loans": 9364,
+   "capital_utilization": 0.9999820559452258,
+   "observed_charge_off_rate_funded": 0.11725758222981632,
+   "expected_credit_loss": 7524841.098164344,
+   "expected_profit": 11944556.806552105,
+   "simulated_profit_given_outcomes": 10813395.037342828
+  }
+ ],
+ "applicants": 30818,
+ "budget": 138346657.5,
+ "budget_share": 0.3,
+ "solver": "Optimal (proven within a 0.001% gap)",
+ "observed_charge_off_rate_all": 0.16227529365954962,
+ "policy": {
+  "name": "Balanced",
+  "max_pd": 0.18,
+  "min_fico": 670,
+  "max_dti": 30,
+  "max_loan": 35000,
+  "min_profit": 0,
+  "review_margin": 0.02,
+  "max_portfolio_pd": 0.13,
+  "max_imputed": 2,
+  "max_unusual": 2
+ },
+ "constraints": {
+  "budget": 138346657.5,
+  "max_expected_loss": null,
+  "max_portfolio_pd": 0.13,
+  "max_per_customer": null,
+  "max_purpose_share": 0.65,
+  "time_limit_s": 60,
+  "mip_gap": 0.0005
+ },
+ "rules": {
+  "min_fico": 690,
+  "max_dti": 25.0,
+  "max_lti": 0.35
+ }
+}

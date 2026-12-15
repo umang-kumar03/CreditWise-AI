@@ -1,0 +1,314 @@
+{
+ "model_version": "catboost-20261215.1357",
+ "model_key": "catboost",
+ "model_name": "CatBoost",
+ "trained_at": "2026-12-15T13:57:26+00:00",
+ "preprocessing_version": "1.0.0",
+ "calibration_method": "sigmoid",
+ "calibrator": {
+  "a": 1.0764887502563667,
+  "b": 0.021069267098834586
+ },
+ "hyperparameters": {
+  "learning_rate": 0.05,
+  "l2_leaf_reg": 10,
+  "iterations": 300,
+  "depth": 5
+ },
+ "seed": 42,
+ "features": [
+  "annual_inc",
+  "loan_amnt",
+  "term",
+  "fico_score",
+  "dti",
+  "delinq_2yrs",
+  "emp_length",
+  "credit_history_months",
+  "revol_bal",
+  "revol_util",
+  "open_acc",
+  "total_acc",
+  "inq_last_6mths",
+  "mort_acc",
+  "pub_rec",
+  "loan_to_income",
+  "principal_to_income",
+  "revol_bal_to_income",
+  "home_ownership",
+  "purpose"
+ ],
+ "inputs": [
+  "annual_inc",
+  "loan_amnt",
+  "term",
+  "fico_score",
+  "dti",
+  "delinq_2yrs",
+  "emp_length",
+  "credit_history_months",
+  "home_ownership",
+  "purpose",
+  "revol_bal",
+  "revol_util",
+  "open_acc",
+  "total_acc",
+  "inq_last_6mths",
+  "mort_acc",
+  "pub_rec"
+ ],
+ "encoded_features": [
+  "annual_inc",
+  "loan_amnt",
+  "term",
+  "fico_score",
+  "dti",
+  "delinq_2yrs",
+  "emp_length",
+  "credit_history_months",
+  "revol_bal",
+  "revol_util",
+  "open_acc",
+  "total_acc",
+  "inq_last_6mths",
+  "mort_acc",
+  "pub_rec",
+  "loan_to_income",
+  "principal_to_income",
+  "revol_bal_to_income",
+  "emp_length__missing",
+  "mort_acc__missing",
+  "home_ownership=MORTGAGE",
+  "home_ownership=OTHER",
+  "home_ownership=OWN",
+  "home_ownership=RENT",
+  "purpose=car",
+  "purpose=credit_card",
+  "purpose=debt_consolidation",
+  "purpose=home_improvement",
+  "purpose=house",
+  "purpose=major_purchase",
+  "purpose=medical",
+  "purpose=moving",
+  "purpose=other",
+  "purpose=renewable_energy",
+  "purpose=small_business",
+  "purpose=vacation",
+  "purpose=wedding"
+ ],
+ "thresholds": {
+  "policy_max_pd": {
+   "conservative": 0.115,
+   "balanced": 0.18,
+   "aggressive": 0.28
+  },
+  "policy_targets": {
+   "conservative": 0.07781179289231997,
+   "balanced": 0.10893651004924795,
+   "aggressive": 0.13694875549048316
+  },
+  "risk_bands": {
+   "low_max": 0.1,
+   "medium_max": 0.2
+  },
+  "validation_default_rate": 0.15562358578463995,
+  "classification": 0.1599376124830166
+ },
+ "cohort_fingerprint": "e1f27a6f41b47328dd1ebe57998fdc61d478e4a8302cbe34cf08882d8eba76b9",
+ "records": {
+  "calib": 43858,
+  "oot36": 423104,
+  "test": 30818,
+  "train": 106728,
+  "valid": 37565
+ },
+ "outcome_definition": "Charged Off (1) versus Fully Paid (0) over the full contract, mature vintages only",
+ "domain": {
+  "numeric": {
+   "annual_inc": {
+    "min": 4800.0,
+    "max": 7141778.0,
+    "p001": 10925.412,
+    "p999": 500000.0,
+    "median": 61000.0,
+    "missing_rate": 0.0
+   },
+   "loan_amnt": {
+    "min": 1000.0,
+    "max": 35000.0,
+    "p001": 1000.0,
+    "p999": 35000.0,
+    "median": 12000.0,
+    "missing_rate": 0.0
+   },
+   "term": {
+    "min": 36.0,
+    "max": 60.0,
+    "p001": 36.0,
+    "p999": 60.0,
+    "median": 36.0,
+    "missing_rate": 0.0
+   },
+   "fico_score": {
+    "min": 662.0,
+    "max": 842.0,
+    "p001": 662.0,
+    "p999": 827.0,
+    "median": 692.0,
+    "missing_rate": 0.0
+   },
+   "dti": {
+    "min": 0.0,
+    "max": 34.99,
+    "p001": 0.25,
+    "p999": 34.84,
+    "median": 16.74,
+    "missing_rate": 0.0
+   },
+   "delinq_2yrs": {
+    "min": 0.0,
+    "max": 29.0,
+    "p001": 0.0,
+    "p999": 6.0,
+    "median": 0.0,
+    "missing_rate": 0.0
+   },
+   "emp_length": {
+    "min": 0.0,
+    "max": 10.0,
+    "p001": 0.0,
+    "p999": 10.0,
+    "median": 6.0,
+    "missing_rate": 0.03828423656397571
+   },
+   "credit_history_months": {
+    "min": 36.0,
+    "max": 750.0,
+    "p001": 39.0,
+    "p999": 555.0,
+    "median": 166.0,
+    "missing_rate": 0.0
+   },
+   "revol_bal": {
+    "min": 0.0,
+    "max": 2568995.0,
+    "p001": 0.0,
+    "p999": 196321.65200000076,
+    "median": 12483.5,
+    "missing_rate": 0.0
+   },
+   "revol_util": {
+    "min": 0.0,
+    "max": 122.5,
+    "p001": 0.0,
+    "p999": 99.9,
+    "median": 61.5,
+    "missing_rate": 0.0006746120980436249
+   },
+   "open_acc": {
+    "min": 0.0,
+    "max": 53.0,
+    "p001": 2.0,
+    "p999": 32.0,
+    "median": 10.0,
+    "missing_rate": 0.0
+   },
+   "total_acc": {
+    "min": 2.0,
+    "max": 99.0,
+    "p001": 3.0,
+    "p999": 63.0,
+    "median": 23.0,
+    "missing_rate": 0.0
+   },
+   "inq_last_6mths": {
+    "min": 0.0,
+    "max": 8.0,
+    "p001": 0.0,
+    "p999": 6.0,
+    "median": 0.0,
+    "missing_rate": 0.0
+   },
+   "mort_acc": {
+    "min": 0.0,
+    "max": 29.0,
+    "p001": 0.0,
+    "p999": 13.0,
+    "median": 1.0,
+    "missing_rate": 0.07022524548384679
+   },
+   "pub_rec": {
+    "min": 0.0,
+    "max": 54.0,
+    "p001": 0.0,
+    "p999": 3.0,
+    "median": 0.0,
+    "missing_rate": 0.0
+   },
+   "loan_to_income": {
+    "min": 0.002075813613920791,
+    "max": 0.7125,
+    "p001": 0.014350625,
+    "p999": 0.5,
+    "median": 0.20833333333333334,
+    "missing_rate": 0.0
+   },
+   "principal_to_income": {
+    "min": 0.0006919378713069304,
+    "max": 0.2375,
+    "p001": 0.00471689766964203,
+    "p999": 0.16666666666666666,
+    "median": 0.061731326412999256,
+    "missing_rate": 0.0
+   },
+   "revol_bal_to_income": {
+    "min": 0.0,
+    "max": 6.086388059701492,
+    "p001": 0.0,
+    "p999": 1.5649852309043057,
+    "median": 0.20955456349206347,
+    "missing_rate": 0.0
+   }
+  },
+  "categories": {
+   "home_ownership": {
+    "MORTGAGE": 0.5002061314744022,
+    "RENT": 0.4224477175624016,
+    "OWN": 0.07652162506558728,
+    "OTHER": 0.0008245258976088749
+   },
+   "purpose": {
+    "debt_consolidation": 0.5874653324338506,
+    "credit_card": 0.2183494490667866,
+    "home_improvement": 0.056957874222322166,
+    "other": 0.04704482422607001,
+    "major_purchase": 0.02191552357394498,
+    "small_business": 0.01813020013492242,
+    "car": 0.01268645528820928,
+    "wedding": 0.009847462708942357,
+    "medical": 0.008844914174349749,
+    "house": 0.006961622067311296,
+    "moving": 0.005837268570571921,
+    "vacation": 0.005031481897908702,
+    "renewable_energy": 0.0009275916348099843
+   }
+  }
+ },
+ "files": {
+  "model": {
+   "path": "artifacts/models/final_model.joblib",
+   "sha256": "7a75572d522e268ce8d9cff29a258abdd8507f7fb79edec921e84766ed987d7f",
+   "bytes": 85757
+  },
+  "preprocessor": {
+   "path": "artifacts/preprocessing/preprocessor.joblib",
+   "sha256": "db26baf57593df82b2be4ac0ba9577bf8430044d181ea5e2dddcc492768b7f3b",
+   "bytes": 951
+  },
+  "calibrator": {
+   "path": "artifacts/calibration/calibrator.joblib",
+   "sha256": "5d6d6b12c7aa471bdf55e1c1404d553e40edd51adabc857fceea5fdcafd730fe",
+   "bytes": 90
+  }
+ }
+}
